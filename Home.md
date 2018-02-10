@@ -7,6 +7,7 @@ Our group will be making a top down shooter. The details of the game have not al
 
 * [[Roles and Responsibilities]]
 * [[Organization Chart]]
+* [[Requirements]]
 
 ## Group Members
 
