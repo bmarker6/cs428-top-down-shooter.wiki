@@ -33,3 +33,5 @@ Character team challenges:
 Level team challenges:
 * Having smooth character/obstacle interaction
 * Obstacle variety
+
+![Architecture Document](https://github.com/bmarker6/cs428-top-down-shooter/blob/master/TopDownShooter/Architecture%20Design.jpg?raw=true)
