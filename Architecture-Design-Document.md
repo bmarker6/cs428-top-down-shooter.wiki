@@ -2,13 +2,13 @@
 ### Top Down Shooter
 
 ## Purpose of Document
-The purpose of this document is to provide an insight into the architecture of the Top Down Shooter project. We will briefly discuss implementation as well as difficult problems we foresee happening in each team.
+The purpose of this document is to provide insight into the architecture of the Top Down Shooter project. We will briefly discuss implementation as well as difficult problems we foresee happening in each team.
 
 ## Purpose of Product
-The purpose of this project is to not only create a small, fun top down shooter game, but also to learn how game engine technologies work and how best to utilize them in a team setting.
+The purpose of this project is to not only create a small, fun, top down shooter game, but also to learn how game engine technologies work and how best to utilize them in a team setting.
 
 ## Overall System Architecture
-The game engine we have chosen to use is the Unity engine. The game will be built with Unity’s built in code libraries and assets along with some custom imported assets. The built in libraries provide additional function to each object built in Unity including physics, collision, drawing and other transformations. This reduces the amount of code necessary as the scaffolding is already in place.
+The game engine we have chosen to use is the Unity engine. The game will be built with Unity’s built in code libraries and assets along with some custom imported assets. The built-in libraries provide additional function to each object built in Unity including physics, collision, drawing, and other transformations. This reduces the amount of code necessary as the scaffolding is already in place.
 
 The game’s UI ultimately consists of and is controlled by our assets. We will have multiple types of assets in our game including materials, models, prefabs, scenes, scripts, and audio. 
 
