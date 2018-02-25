@@ -5,6 +5,7 @@ Welcome to the cs428-top-down-shooter wiki!
 
 Our group will be making a top down shooter. The details of the game have not all been decided yet and will be added to the wiki as they are decided on.
 
+* [[Architecture Design Document]]
 * [[Roles and Responsibilities]]
 * [[Organization Chart]]
 * [[Requirements]]
