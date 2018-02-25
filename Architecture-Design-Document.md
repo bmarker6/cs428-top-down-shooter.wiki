@@ -33,5 +33,3 @@ Character team challenges:
 Level team challenges:
 * Having smooth character/obstacle interaction
 * Obstacle variety
-
-![Architecture Design](https://drive.google.com/file/d/1Wfgv_7b2l8-O_Deq8-UnPCg-RqHL6AUC/preview)
