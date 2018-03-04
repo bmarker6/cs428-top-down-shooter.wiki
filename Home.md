@@ -10,6 +10,8 @@ Our group will be making a top down shooter. The details of the game have not al
 * [[Organization Chart]]
 * [[Requirements]]
 * [[Pert and Gantt Charts]]
+* [[Testing Plan and Spec]]
+
 
 ## Group Members
 
