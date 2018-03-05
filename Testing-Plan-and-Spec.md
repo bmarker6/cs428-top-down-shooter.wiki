@@ -19,8 +19,16 @@ The project manager (and others as time permits) will test and play the game, ma
 
 Special care will be taken by the project manager to test edge cases (see the testing specification for more detail).
 
+#### Third-Party User Testing
+
+In addition to doing internal user testing, we'll have friends and family play the game (once it's in a playable state). We'll watch as they play and take notes of things the user struggles with/misses. After they've played for a little while, we'll ask them questions about their experience. The questions may include:
+* Was it fun? 
+* What should we add to make it better?
+* What should we remove?
+* Did anything feel awkward?
+
 ### Unit Testing
-As needed, we will do some unit testing using unity's test runner. Since we're making a game, the unit tests will be more to verify that our math is correct rather than to verify that our program functions. We can add tests for a character taking damage, calculate the amount of ammo a character has, detecting collisions, etc.  
+As needed, we will do some unit testing using unity's test runner. Since we're making a game, the unit tests will be more to verify that our math is correct rather than to verify that our program functions. We may add tests for a character taking damage, calculate the amount of ammo a character has, detecting collisions, etc. 
 
 ## Test Specification
 Flow
